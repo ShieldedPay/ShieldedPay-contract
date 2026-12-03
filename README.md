@@ -1,5 +1,9 @@
 # ShieldedPay Contracts 🔒
 
+[![CI](https://github.com/chinmayee5599/ShieldedPay-contract/actions/workflows/ci.yml/badge.svg)](https://github.com/chinmayee5599/ShieldedPay-contract/actions/workflows/ci.yml)
+[![Rust Edition](https://img.shields.io/badge/Rust%20Edition-2021-orange?logo=rust)](https://github.com/chinmayee5599/ShieldedPay-contract/blob/main/Cargo.toml)
+[![Soroban SDK](https://img.shields.io/badge/Soroban%20SDK-27.0.5-blue)](https://github.com/chinmayee5599/ShieldedPay-contract/blob/main/Cargo.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/chinmayee5599/ShieldedPay-contract/blob/main/LICENSE)
 **Smart contracts for privacy-first global payroll on Stellar.**
 
 This repository contains the Soroban smart contracts that power ShieldedPay's on-chain operations: treasury management, payroll commitment verification, and payment claims.
