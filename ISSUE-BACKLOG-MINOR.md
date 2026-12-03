@@ -21,7 +21,7 @@ Add comprehensive Rust docstrings and inline comments detailing the `0x00` (leaf
 
 ---
 
-## #2: Add Soroban SDK version, build status, and Apache-2.0 license badges to README
+## #2: Add Soroban SDK version, build status, and MIT license badges to README
 
 - **Labels**: `complexity:trivial, contract, documentation`
 
@@ -32,7 +32,7 @@ Add comprehensive Rust docstrings and inline comments detailing the `0x00` (leaf
 Enhance the repository README with clear status badges for Soroban SDK version, test suite status, and licensing.
 
 ### Requirements
-- Add Shields.io badges for Rust edition, Soroban SDK v22, and Apache-2.0 license.
+- Add Shields.io badges for Rust edition, Soroban SDK version, and MIT license.
 - Ensure all badge links point to valid GitHub Actions workflow runs and repository files.
 - Verify markdown rendering is formatted cleanly.
 
